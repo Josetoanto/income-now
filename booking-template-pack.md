@@ -2,7 +2,7 @@
 
 Free download. Paid setup help: $19 USD through https://link.mercadopago.com.mx/ecosystem (enter 19 USD).
 
-This pack contains a Google Sheets booking layout, conflict checks, reminder logic, and the Apps Script needed to install both triggers. No account creation, no subscription, no testimonials, no income claim.
+This pack contains a Google Sheets booking layout, conflict checks, reminder logic, and the Apps Script needed to install both triggers. No account creation, no subscription, no testimonials, no income claim. Drafted with AI assistance and reviewed before publication.
 
 ## What you get
 
