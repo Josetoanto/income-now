@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://josetoanto.github.io/income-now/sitemap.xml
